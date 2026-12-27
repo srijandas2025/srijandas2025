@@ -1,12 +1,12 @@
 <!-- Profile Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1021,45:0F2942,100:00F5A0&height=220&section=header&text=Srijan%20Das&fontSize=58&fontColor=FFFFFF&fontAlignY=37&desc=Electronics%20Engineer%20%E2%9A%A1%20Embedded%20%26%20RF%20Systems%20%E2%80%A2%20Power%20%26%20Analog%20Hardware&descAlignY=59&descSize=16&animation=fadeIn" width="100%" alt="Srijan Das Banner" />
+  <img src="./assets/banner-header.svg" width="100%" alt="Srijan Das Banner" />
 </div>
 
 <!-- Animated Typing Tagline -->
 <div align="center">
   <a href="https://github.com/srijandas2025">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=00F5A0&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=42&lines=Building+Microcontrollerless+Analog+%26+Power+Circuits+%E2%9A%A1;Turning+ESP32-S3+into+2.4+GHz+SDR+%26+RF+Tools+%F0%9F%93%A1;Designing+KiCad+PCBs%2C+IoT+%26+Edge+AI+Systems+%F0%9F%A4%96;Open+to+Elder+Care+Tech+%26+Hardware+Collaborations+%F0%9F%A4%9D" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2800&pause=900&color=00F5A0&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=42&lines=Building+Microcontrollerless+Analog+%26+Power+Circuits+%E2%9A%A1;Turning+ESP32-S3+into+2.4+GHz+SDR+%26+RF+Tools+%F0%9F%93%A1;Designing+KiCad+PCBs%2C+IoT+%26+Edge+AI+Systems+%F0%9F%A4%96;Open+to+Elder+Care+Tech+%26+Hardware+Collaborations+%F0%9F%A4%9D" alt="Typing SVG" />
   </a>
 </div>
 
@@ -167,14 +167,6 @@ flowchart LR
   <img src="https://streak-stats.demolab.com/?user=srijandas2025&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=srijandas2025&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=srijandas2025&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub Trophies" />
-</div>
-
 ---
 
 ## 🐍 Repository Contribution Snake
@@ -197,5 +189,5 @@ flowchart LR
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1021,45:0F2942,100:00F5A0&height=100&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./assets/banner-footer.svg" width="100%" alt="Footer Banner" />
 </div>
