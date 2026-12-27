@@ -20,7 +20,7 @@
   <a href="https://linkedin.com/in/srijan-das-ece">
     <img src="https://img.shields.io/badge/LinkedIn-srijan--das--ece-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="youtube.com/channel/UC2ft0D90xEdYuRmg80CY5wA">
+  <a href="https://www.youtube.com/channel/UC2ft0D90xEdYuRmg80CY5wA">
     <img src="https://img.shields.io/badge/YouTube-Creative_Electronics-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   <a href="https://instagram.com/srijan7479">
